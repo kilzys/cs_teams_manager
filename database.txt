@@ -40,8 +40,8 @@ Passion UA,0,0,1,-5,0
 ARCRED,0,0,1,-5,0
 Qiang,0,0,1,-5,0
 Permitta,2,0,4,-4,0
-Rebels,7,4,2,55,0
-Eternal Fire,8,2,5,42,0
+Rebels,10,0,7,54,0
+Eternal Fire,12,3,6,74,0
 3DMAX,0,0,1,-5,0
 Aurora,0,0,1,-5,0
 Complexity,0,0,1,-5,0
@@ -65,7 +65,7 @@ Sharks,0,0,1,-5,0
 ODDIK,0,0,1,-5,0
 inSanitY,0,0,1,-5,0
 Team Solid,4,0,4,15,0
-Bounty Hunters,5,0,2,40,0
+Bounty Hunters,9,0,8,45,0
 Galorys,0,0,1,-5,0
 Spirit Academy,4,0,5,8,0
 Tricked,0,0,1,-5,0

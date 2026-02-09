@@ -1,0 +1,164 @@
+Vitality,7,7,0,77,0
+Astralis,1,0,4,-12,0
+Liquid,7,3,2,52,0
+Mythic,0,0,1,-5,0
+Heroic,7,5,1,62,0
+Fnatic,0,0,0,0,0
+FaZe,4,0,4,15,0
+BIG,0,0,1,-5,0
+ENCE,3,0,4,5,0
+Ninjas in Pyjamas,0,0,1,-5,0
+FURIA,0,0,3,-15,0
+Legacy,3,0,4,5,0
+MIBR,4,0,5,8,0
+Natus Vincere,11,2,7,58,0
+MOUZ,0,0,1,-5,0
+G2,5,0,4,22,0
+OG,8,0,6,39,0
+paiN,0,0,1,-5,0
+Imperial,0,0,1,-5,0
+Virtus.pro,2,0,4,-4,0
+Spirit,7,4,1,60,0
+Entropiq,1,0,4,-12,0
+Copenhagen Flames,11,4,4,84,0
+Envy,0,0,1,-5,0
+iBUYPOWER,4,0,4,15,0
+Evil Geniuses,0,0,1,-5,0
+Dignitas,0,0,1,-5,0
+Cloud9,5,0,4,23,0
+SK,3,0,4,5,0
+Luminosity,0,0,1,-5,0
+Vexed,0,0,1,-5,0
+Iluminar,7,6,1,66,0
+Falcons,0,0,1,-5,0
+Sangal,0,0,1,-5,0
+ShindeN,1,0,4,-12,0
+SAW,0,0,1,-5,0
+Nexus,3,0,4,5,0
+9Pandas,0,0,1,-5,0
+Passion UA,0,0,1,-5,0
+ARCRED,0,0,1,-5,0
+Qiang,0,0,1,-5,0
+Permitta,2,0,4,-4,0
+Rebels,10,0,7,54,0
+Eternal Fire,12,3,6,74,0
+3DMAX,0,0,1,-5,0
+Aurora,0,0,1,-5,0
+Complexity,0,0,1,-5,0
+M80,3,0,4,7,0
+Wildcard,1,0,4,-12,0
+BESTIA,5,0,4,22,0
+ECSTATIC,2,0,4,-4,0
+RED Canids,6,0,6,22,0
+Case,0,0,1,-5,0
+KRU,0,0,1,-5,0
+Elevate,8,4,4,51,0
+GamerLegion,0,0,1,-5,0
+Underground,2,0,4,-3,0
+9z,0,0,1,-5,0
+Orbit,7,0,6,33,0
+Limitless,0,0,1,-5,0
+Homyno,4,0,4,15,0
+Take Flyte,1,0,2,-2,0
+The Huns,0,0,1,-5,0
+Sharks,0,0,1,-5,0
+ODDIK,0,0,1,-5,0
+inSanitY,0,0,1,-5,0
+Team Solid,4,0,4,15,0
+Bounty Hunters,9,0,8,45,0
+Galorys,0,0,1,-5,0
+Spirit Academy,4,0,5,8,0
+Tricked,0,0,1,-5,0
+The MongolZ,8,1,4,53,0
+FlyQuest,0,0,1,-5,0
+PARIVISION,7,4,1,60,0
+Lynn Vision,0,0,1,-5,0
+VP.Prodigy,2,0,4,-3,0
+TALON,8,4,4,53,0
+NomadS,0,0,1,-5,0
+NAVI Junior,5,0,2,40,0
+BC.Game,0,0,1,-5,0
+Vantage,0,0,1,-5,0
+TYLOO,9,0,8,42,0
+CatEvil,0,0,1,-5,0
+Outsiders,0,0,1,-5,0
+Chinggis Warrios,6,0,7,16,0
+ATOX,0,0,1,-5,0
+IHC,0,0,1,-5,0
+MenaceGG,4,0,4,13,0
+The Dice,0,0,1,-5,0
+ad hoc,0,0,1,-5,0
+Aravt,3,0,4,5,0
+Gods Reign,0,0,1,-5,0
+True Rippers,3,0,5,0,0
+Alliance,4,0,5,10,0
+Carnival,0,0,1,-5,0
+Wings Up,0,0,1,-5,0
+Nemiga,7,4,3,48,0
+Red Viperz,0,0,1,-5,0
+Victores Sumus,0,0,1,-5,0
+Onyx Ravens,7,4,2,53,0
+Skinvault,0,0,1,-5,0
+Reason Gaming,0,0,1,-5,0
+Bad News Eagles,3,0,4,5,0
+Wizards,3,0,5,-1,0
+devils.one,0,0,1,-5,0
+LDLC,0,0,1,-5,0
+Enemy,0,0,1,-5,0
+Titan,5,0,3,31,0
+hoorai,5,0,2,40,0
+GODSENT,3,0,5,0,0
+Verdant,7,6,3,56,0
+Kappa Bar,0,0,1,-5,0
+MAD Lions,0,0,0,0,0
+Copenhagen Wolves,0,0,0,0,0
+Astana Dragons,0,0,0,0,0
+VeryGames,0,0,0,0,0
+mousesports,0,0,0,0,0
+Vox Eminor,0,0,0,0,0
+LGB eSports,0,0,0,0,0
+Venom,0,0,1,-5,0
+ESC,0,0,0,0,0
+Bravado,0,0,0,0,0
+Team Kinguin,0,0,0,0,0
+Counter Logic Games,0,0,0,0,0
+Gambit,0,0,0,0,0
+Space Soldiers,0,0,0,0,0
+Quantum Bellator Fire,0,0,0,0,0
+Avangar,0,0,0,0,0
+Misfits,0,0,0,0,0
+Sprout,0,0,0,0,0
+Flash,0,0,0,0,0
+100 Thieves,0,0,0,0,0
+Immortals,0,0,0,0,0
+Rogue,0,0,0,0,0
+FORZE,0,0,0,0,0
+00 Nation,0,0,0,0,0
+Into the Beach,0,0,0,0,0
+Movistar KOI,0,0,0,0,0
+FLuffy Gangsters,0,0,0,0,0
+NIP Impact,0,0,0,0,0
+FlyQuest RED,0,0,0,0,0
+Heroic Academy,0,0,0,0,0
+Astralis Talent,0,0,0,0,0
+BIG Academy,0,0,0,0,0
+ENCE Academy,0,0,0,0,0
+MOUZ NXT,0,0,0,0,0
+B8,0,0,0,0,0
+QMISTRY,0,0,0,0,0
+Wildcard Academy,0,0,0,0,0
+Tsunami,0,0,0,0,0
+NOVAQ,0,0,0,0,0
+HAVU,0,0,0,0,0
+MANA,0,0,0,0,0
+MIBR Academy,0,0,0,0,0
+AMKAL,0,0,0,0,0
+Hesta,0,0,0,0,0
+kONO,0,0,0,0,0
+SKYFURY,0,0,0,0,0
+GhoulsW,0,0,0,0,0
+paiN Academy,0,0,0,0,0
+Nordix,0,0,0,0,0
+Aether,0,0,0,0,0
+GATERON,0,0,0,0,0
+Shika,0,0,0,0,0
